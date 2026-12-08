@@ -17,8 +17,9 @@ This project analyzes global retail sales data to identify sales trends, profita
 
  4. Dataset
 Global Superstore Dataset (2011–2014).
+Dataset Source: https://www.kaggle.com/datasets/apoorvaappz/global-super-store-dataset?resource=download
 
-5. Key Performance Indicators
+6. Key Performance Indicators
 - Total Sales: 12.64 Million
 - Total Profit: 1.47 Million
 - Profit Margin: Approximately 11.63%
