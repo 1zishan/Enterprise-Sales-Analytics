@@ -50,3 +50,7 @@ This project demonstrates data preparation, business intelligence, data visualiz
  Author
 Zishan Solkar
 Data Analyst Portfolio
+
+## Dashboard Preview
+
+![Enterprise Sales Dashboard](Enterprise_Sales_Dashboard.png)
